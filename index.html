@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TaskFlow | To-Do List</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<main class="app">
+<header><a class="brand" href="#">✓ TaskFlow<span>.</span></a><small>● Saved on this device</small></header>
+<section class="intro"><p class="eyebrow">YOUR PERSONAL WORKSPACE</p><h1>Make room for<br><span>what matters.</span></h1><p>A little progress each day adds up. Capture your tasks and keep moving forward.</p></section>
+<section class="panel">
+<div class="panel-head"><div><p class="eyebrow">TASK MANAGER</p><h2>My tasks</h2></div><div class="remaining"><strong id="remainingCount">0</strong><small>remaining</small></div></div>
+<form id="taskForm"><label class="sr-only" for="taskInput">New task</label><input id="taskInput" maxlength="120" placeholder="What do you need to do?" required><button type="submit">＋ Add task</button></form>
+<p id="message" role="status"></p>
+<div class="toolbar"><div class="filters"><button class="filter active" data-filter="all" aria-pressed="true">All <b id="allCount">0</b></button><button class="filter" data-filter="active" aria-pressed="false">Active <b id="activeCount">0</b></button><button class="filter" data-filter="completed" aria-pressed="false">Completed <b id="completedCount">0</b></button></div><button id="clearCompleted" class="clear">Clear completed</button></div>
+<ul id="taskList" aria-label="Your tasks"></ul>
+<div id="emptyState" class="empty"><div>✦</div><h3 id="emptyTitle">Your list is clear.</h3><p id="emptyText">Add a task above and make today count.</p></div>
+<footer><span>● Your tasks stay saved after refresh</span><span id="totalLabel">0 tasks total</span></footer>
+</section>
+<div class="page-foot">Small steps. Real progress. <span>© <span id="year"></span> TaskFlow</span></div>
+</main>
+</body>
+</html>
